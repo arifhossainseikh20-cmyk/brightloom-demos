@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Demo website concept for Koshe Kosha, Restaurant in Ripon Street, Kolkata 700016. Made by BrightLoom Digital from publicly listed details.">
+<title>Koshe Kosha — Website Demo by BrightLoom Digital</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:#171321;background:#faf8ff;line-height:1.6}
+a{color:inherit}.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(255,255,255,.72);border-bottom:1px solid rgba(0,0,0,.06)}
+.navin{max-width:1120px;margin:auto;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{font-weight:800;letter-spacing:-.02em}.badge{background:#f59e0b;color:#fff;font-size:11px;font-weight:800;letter-spacing:.12em;padding:5px 11px;border-radius:999px}
+.hero{position:relative;overflow:hidden;background:radial-gradient(900px 480px at 85% -10%,hsl(18 90% 65%/.55),transparent 60%),radial-gradient(700px 420px at -10% 110%,hsl(18 85% 55%/.4),transparent 60%),linear-gradient(140deg,#431407,hsl(18 70% 28%));color:#fff}
+.heroin{max-width:1120px;margin:auto;padding:76px 20px 84px;animation:rise .8s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:12px;font-weight:700;opacity:.85}
+h1{font-size:clamp(40px,7vw,72px);line-height:1.02;letter-spacing:-.03em;margin:14px 0}
+.tag{font-size:clamp(17px,2.4vw,21px);max-width:640px;opacity:.92}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:16px}
+.btn-a{background:#f59e0b;color:#fff;box-shadow:0 10px 28px hsl(18 90% 45%/.45)}
+.btn-g{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.fact{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(8px);border-radius:14px;padding:10px 16px;font-size:14px}
+main{max-width:1120px;margin:auto;padding:56px 20px}
+h2{font-size:clamp(26px,4vw,38px);letter-spacing:-.02em;margin:0 0 8px}.sub{color:#5b5470;max-width:680px;margin:0 0 26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:#fff;border:1px solid rgba(0,0,0,.06);border-radius:20px;padding:24px;box-shadow:0 8px 30px rgba(30,10,60,.07)}
+.card h3{margin:0 0 8px}.card p{margin:0;color:#4c4560}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.tab{padding:9px 18px;border-radius:999px;border:1px solid rgba(0,0,0,.12);background:#fff;cursor:pointer;font-weight:600;font-size:15px}
+.tab[aria-selected=true]{background:#431407;color:#fff;border-color:#431407}
+.panel{display:none}.panel.on{display:block;animation:rise .4s ease both}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:18px}@media(max-width:760px){.split{grid-template-columns:1fr}}
+label{font-weight:600;font-size:14px;display:block;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:12px 14px;border:1px solid rgba(0,0,0,.16);border-radius:12px;font:inherit;background:#fff}
+.note{font-size:13px;color:#6b6482}.ok{color:#15803d;font-weight:600}
+footer{background:#431407;color:#fff;padding:36px 20px;text-align:center;font-size:14px}
+footer a{opacity:.9}
+.chatbtn{position:fixed;right:18px;bottom:18px;z-index:60;background:#f59e0b;color:#fff;border:0;border-radius:999px;padding:14px 20px;font-weight:800;cursor:pointer;box-shadow:0 12px 30px rgba(0,0,0,.28);font-size:15px}
+.chat{position:fixed;right:18px;bottom:78px;z-index:60;width:min(340px,calc(100vw - 36px));background:#fff;border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.3);overflow:hidden;display:none}
+.chat.on{display:block}.chathead{background:#431407;color:#fff;padding:14px 18px;font-weight:700}
+.chatlog{padding:14px;height:220px;overflow:auto;font-size:14px}
+.msg{background:#f1eefc;border-radius:14px;padding:9px 12px;margin:0 0 9px}.msg.me{background:hsl(18 85% 92%);text-align:right}
+.chatform{display:flex;gap:8px;padding:12px;border-top:1px solid rgba(0,0,0,.08)}.chatform input{flex:1}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav><div class="navin"><span class="logo">Koshe Kosha</span><span class="badge">DEMO CONCEPT</span></div></nav>
+<header class="hero"><div class="heroin">
+<p class="eyebrow">Restaurant · Ripon Street, Kolkata 700016</p>
+<h1>Koshe Kosha</h1>
+<p class="tag">A warm, modern home on the web for a Ripon Street favourite.</p>
+<div class="cta"><a class="btn btn-a" href="tel:+919830949494">Call 09830949494</a>
+<a class="btn btn-g" href="#enquire">Send an enquiry</a></div>
+<div class="facts"><span class="fact">📍 Ripon Street, Kolkata 700016</span><span class="fact">🕐 11:00 AM – 11:00 PM (public listing)</span><span class="fact">📞 09830949494</span></div>
+</div></header>
+<main id="main">
+<section><h2>Explore</h2><p class="sub">This free demo shows how the full website can present your business. Menu, services, photos and prices are added only from information you confirm — nothing here is invented.</p>
+<div class="tabs" role="tablist"><button class="tab" role="tab" aria-selected="true">Menu</button><button class="tab" role="tab" aria-selected="false">Visit</button><button class="tab" role="tab" aria-selected="false">Enquire</button></div><div class="panel card on" role="tabpanel"><h3>Menu</h3><p>Your confirmed menu, beautifully presented — dishes, descriptions and prices added only from what you approve.</p></div><div class="panel card" role="tabpanel"><h3>Visit</h3><p>Address, timings and one-tap calling, so guests reach you without hunting through listings.</p></div><div class="panel card" role="tabpanel"><h3>Enquire</h3><p>WhatsApp and chat enquiry paths for table and order questions, answered from your confirmed details.</p></div></section>
+<section style="margin-top:52px"><h2>What the full version adds</h2><p class="sub">Built around how your customers actually reach you.</p>
+<div class="grid">
+<div class="card"><h3>💬 WhatsApp enquiry</h3><p>One tap from the website into a WhatsApp conversation, with a guided greeting and menu.</p></div>
+<div class="card"><h3>🤖 Chat agent</h3><p>Instant answers to location, timing and service questions — from details you approve. Try the demo assistant below.</p></div>
+<div class="card"><h3>🎬 UGC ads &amp; Reels</h3><p>Short social videos that bring new customers to this page, made for Instagram and Facebook.</p></div>
+</div></section>
+<section id="enquire" style="margin-top:52px"><h2>Visit &amp; enquire</h2><p class="sub">Reach Koshe Kosha directly, or preview how an enquiry would look.</p>
+<div class="split">
+<div class="card"><h3>Contact</h3>
+<p><strong>Address:</strong> Ripon Street, Kolkata 700016<br><strong>Phone:</strong> 09830949494<br><strong>Timings:</strong> 11:00 AM – 11:00 PM (public listing)</p>
+<p style="margin-top:16px"><a class="btn btn-a" href="tel:+919830949494">Call now</a> <a class="btn" style="border:1px solid rgba(0,0,0,.18)" href="https://www.google.com/maps/search/?api=1&query=Koshe%20Kosha%20Ripon%20Street%2C%20Kolkata%20700016" target="_blank" rel="noopener">Open in Maps</a></p></div>
+<form class="card" id="enquiry" novalidate><h3>Enquiry preview</h3>
+<label for="nm">Your name</label><input id="nm" autocomplete="name" placeholder="Your name">
+<label for="want">I want to enquire about</label>
+<select id="want"><option>Website / services</option><option>Booking / order</option><option>Prices</option><option>Something else</option></select>
+<label for="msg">Message</label><textarea id="msg" rows="3" placeholder="Write your question"></textarea>
+<p style="margin-top:16px"><button class="btn btn-a" type="submit">Preview message</button></p>
+<p class="note" id="formout">Demo only — this form sends nothing.</p></form>
+</div></section>
+</main>
+<footer><p><strong>Koshe Kosha</strong> · Ripon Street, Kolkata 700016</p>
+<p>Free demo concept by BrightLoom Digital · Not the official website · Details from a <a href="https://www.openstreetmap.org/node/7053793930" target="_blank" rel="noopener">public listing</a>, to be confirmed by the business.</p></footer>
+<button class="chatbtn" id="chatbtn" aria-label="Open demo chat assistant">💬 Ask us</button>
+<div class="chat" id="chat"><div class="chathead">Koshe Kosha — demo assistant</div>
+<div class="chatlog" id="chatlog"></div>
+<form class="chatform" id="chatform"><input id="chatin" placeholder="Ask about location, phone, timings" aria-label="Chat message"><button class="tab" type="submit">Send</button></form></div>
+<script>
+const tabs=document.querySelectorAll('.tab'),panels=document.querySelectorAll('.panel');
+tabs.forEach((t,i)=>t.addEventListener('click',()=>{tabs.forEach(x=>x.setAttribute('aria-selected','false'));t.setAttribute('aria-selected','true');panels.forEach(p=>p.classList.remove('on'));panels[i].classList.add('on')}));
+const form=document.getElementById('enquiry');
+form.addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('nm').value.trim(),w=document.getElementById('want').value,m=document.getElementById('msg').value.trim();
+const out=document.getElementById('formout');
+if(!n){out.textContent='Please add your name.';out.className='note';return}
+const text=`Hello Koshe Kosha, I am ${n}. I want to enquire about: ${w}. ${m}`.trim();
+out.innerHTML='Demo only — nothing was sent. Your message preview:<br><strong></strong> <button type="button" class="tab" id="copyb">Copy</button>';
+out.querySelector('strong').textContent=text;out.className='note ok';
+document.getElementById('copyb').onclick=()=>navigator.clipboard&&navigator.clipboard.writeText(text);});
+const chat=document.getElementById('chat'),log=document.getElementById('chatlog');
+document.getElementById('chatbtn').onclick=()=>{chat.classList.toggle('on')};
+function say(t,me){const d=document.createElement('p');d.className='msg'+(me?' me':'');d.textContent=t;log.appendChild(d);log.scrollTop=log.scrollHeight}
+say('Hello! This is a demo assistant for Koshe Kosha. Ask me about location, phone or timings.');
+document.getElementById('chatform').addEventListener('submit',e=>{e.preventDefault();const i=document.getElementById('chatin'),q=i.value.trim();if(!q)return;say(q,true);i.value='';
+const s=q.toLowerCase();let a='For that, please call 09830949494 — the full version answers from details the business confirms.';
+if(/where|address|location|reach/.test(s))a='We are at Ripon Street, Kolkata 700016.';
+else if(/phone|call|number|contact/.test(s))a='You can call 09830949494.';
+else if(/time|open|hour|when/.test(s))a='Timings: 11:00 AM – 11:00 PM (public listing).';
+else if(/price|cost|menu|rate/.test(s))a='Prices and menu/services are added only from information the business confirms — nothing is invented in this demo.';
+say(a);});
+</script>
+</body></html>
