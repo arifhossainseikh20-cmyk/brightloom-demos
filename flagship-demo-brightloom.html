@@ -87,6 +87,18 @@ footer{border-top:1px solid var(--line);padding:56px 20px 110px;color:var(--mute
 .chat-in input{flex:1}
 .quick{display:flex;flex-wrap:wrap;gap:8px;padding:0 16px 12px}
 .quick button{background:var(--glass);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:6px 12px;cursor:pointer;font-size:13px}
+
+.quickbar{position:relative;z-index:3;max-width:1180px;margin:-34px auto 0;padding:0 20px}
+.quickbar-in{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:rgba(23,20,34,.92);border:1px solid var(--line);border-radius:20px;padding:16px 22px;backdrop-filter:blur(12px);box-shadow:0 18px 44px rgba(0,0,0,.45)}
+.qi{display:flex;align-items:center;gap:9px;font-size:15px}.qi b{color:var(--gold)}
+.dot{width:10px;height:10px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 5px rgba(34,197,94,.2);animation:pulse 1.8s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 9px rgba(34,197,94,.05)}}
+.dish .story{font-style:italic}
+.wa-preview{background:#0b141a;border:1px solid rgba(34,197,94,.4);border-radius:20px;padding:20px;margin-top:20px}
+.wa-bubble{background:#005c4b;color:#e7ffdb;border-radius:14px 14px 4px 14px;padding:14px 16px;font-size:15px;white-space:pre-wrap;max-width:92%}
+.wa-meta{font-size:12px;color:#8696a0;margin-top:8px;text-align:right}
+.bundle{background:linear-gradient(135deg,rgba(245,184,76,.18),rgba(255,107,122,.14),rgba(45,212,191,.14));border:1px solid rgba(245,184,76,.5);border-radius:28px;padding:36px;margin-top:44px}
+.closing{text-align:center;padding:90px 20px}
 @media(max-width:820px){.nav-links{display:none}.split{grid-template-columns:1fr}.sticky-cta{display:flex}.chat-btn{bottom:86px}.chat-box{bottom:160px}section{padding:70px 18px}}
 </style>
 </head>
@@ -94,24 +106,30 @@ footer{border-top:1px solid var(--line);padding:56px 20px 110px;color:var(--mute
 <div class="demo-badge">DEMO WEBSITE</div>
 <nav><div class="nav-in">
 <a class="logo" href="#top">The Lantern <span>House</span></a>
-<div class="nav-links"><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a><a href="#grow">Grow With BrightLoom</a><a href="#faq">FAQ</a></div>
-<a class="btn btn-wa" href="#visit">WhatsApp Us</a>
+<div class="nav-links"><a href="#menu">Menu</a><a href="#story">Our Story</a><a href="#book">Reserve</a><a href="#events">Events</a><a href="#grow">Grow With BrightLoom</a><a href="#faq">FAQ</a></div>
+<a class="btn btn-wa" href="#book">Reserve a Table</a>
 </div></nav>
 
 <header class="hero" id="top">
 <div class="orb orb1"></div><div class="orb orb2"></div><div class="orb orb3"></div>
 <div class="hero-in">
 <span class="eyebrow">Premium Café · Kolkata · Demo</span>
-<h1>Evenings taste better<br>under <span class="grad">warm lantern light.</span></h1>
-<p>A fictional premium café, built as a BrightLoom Digital flagship demo — this is exactly the kind of website your customers could land on: fast, beautiful, and one tap from calling or WhatsApping you.</p>
+<h1>Old-Kolkata soul.<br><span class="grad">New-Kolkata style.</span></h1>
+<p>Where Park Street nostalgia meets tonight's table — a fictional premium café, built as a BrightLoom Digital flagship demo. This is exactly the website your customers could land on: fast, beautiful, and one tap from reserving.</p>
 <div class="cta-row">
-<a class="btn btn-gold" href="#menu">Explore the Menu</a>
-<a class="btn btn-wa" href="#visit">Order on WhatsApp</a>
+<a class="btn btn-gold" href="#book">Reserve a Table</a>
+<a class="btn btn-wa" href="#menu">Explore Menu</a>
 <a class="btn btn-ghost" href="tel:+910000000000">Call the Café</a>
 </div>
 <div class="chips"><span class="chip">☕ Specialty Coffee</span><span class="chip">🍽️ All-Day Kitchen</span><span class="chip">🌿 Rooftop Seating</span><span class="chip">🎂 Celebration Bookings</span></div>
 </div>
 </header>
+<div class="quickbar"><div class="quickbar-in">
+<span class="qi"><span class="dot"></span><b>Open now</b>&nbsp;(demo) · 8 AM – 11 PM daily</span>
+<span class="qi">📍 <b>Park Street area</b>, Kolkata</span>
+<span class="qi">🪑 Rooftop · Family · Work-friendly</span>
+<span class="qi"><a class="btn btn-ghost" style="padding:9px 18px" href="tel:+910000000000">Call</a><a class="btn btn-wa" style="padding:9px 18px" href="#book">WhatsApp</a></span>
+</div></div>
 
 <section id="menu"><div class="wrap reveal">
 <span class="sec-tag">Menu Showcase</span>
@@ -124,6 +142,28 @@ footer{border-top:1px solid var(--line);padding:56px 20px 110px;color:var(--mute
 <div class="card"><div class="icon">🎉</div><h3>Parties &amp; Events</h3><p>Birthday and office bookings with a simple enquiry form — no phone tag needed.</p><span class="tag">Lead Capture</span></div>
 </div></div></section>
 
+<section id="signature" style="padding-top:20px"><div class="wrap reveal">
+<span class="sec-tag">Signature Dishes</span>
+<h2>Plates with a past, made for tonight</h2>
+<p class="lead">Every signature dish carries a short story — that is what turns a menu into a memory. Your real dishes and photos replace these in the live version.</p>
+<div class="grid">
+<div class="card dish"><div class="icon">🍛</div><h3>Lantern Kosha Platter</h3><p class="story">"Slow-cooked the way Sunday afternoons used to taste at home — then plated for the city that never slows down."</p><span class="tag">Chef's Pick</span></div>
+<div class="card dish"><div class="icon">🐟</div><h3>Park Street Fish Fry</h3><p class="story">"A love letter to old cabin culture: crisp, golden, and unapologetically Kolkata."</p><span class="tag">Kolkata Classic</span></div>
+<div class="card dish"><div class="icon">☕</div><h3>Nolen Gur Cold Brew</h3><p class="story">"Winter's date-palm jaggery meets slow-steeped coffee — only while the season lasts."</p><span class="tag">Seasonal</span></div>
+<div class="card dish"><div class="icon">🍮</div><h3>Baked Rosogolla Cheesecake</h3><p class="story">"Two Kolkata icons, one plate. The dessert guests photograph before the first bite."</p><span class="tag">Chef's Pick</span></div>
+</div></div></section>
+
+<section id="story"><div class="wrap reveal">
+<span class="sec-tag">Our Story · Kolkata Roots</span>
+<h2>Born in the lanes, raised by the adda</h2>
+<div class="split" style="margin-top:34px">
+<div><p class="lead">The Lantern House began as a family adda spot — the kind of place where chai went cold because the conversation didn't. Three generations on, the lanterns still glow, the recipes still carry home, and the city outside has changed around us.</p>
+<p class="lead" style="margin-top:16px">That story is your strongest sales tool. BrightLoom writes it, designs it, and puts it where Google and Instagram customers actually read it.</p></div>
+<div class="panel"><h3 style="font-size:21px">🏮 What guests remember</h3>
+<p style="color:var(--muted);margin-top:12px">🌆 Golden-hour rooftop over Park Street<br>🎶 Old Bengali classics, softly, every evening<br>📚 A corner shelf of Kolkata books to borrow<br>☕ Chai refills for long addas — no rushing you out</p>
+<p style="color:var(--muted);font-size:14px;margin-top:16px">Demo copy — your real story, photos and milestones go here.</p></div>
+</div></div></section>
+
 <section id="gallery" style="background:linear-gradient(180deg,transparent,rgba(255,255,255,.03),transparent)"><div class="wrap reveal">
 <span class="sec-tag">Gallery</span>
 <h2>Your space, styled like a magazine</h2>
@@ -133,6 +173,38 @@ footer{border-top:1px solid var(--line);padding:56px 20px 110px;color:var(--mute
 <div class="tile t2"><div>Chef's Counter<small>Watch it being made</small></div></div>
 <div class="tile t3"><div>Garden Nook<small>Quiet work-friendly tables</small></div></div>
 <div class="tile t4"><div>Evening Lights<small>Dinner ambience</small></div></div>
+</div></div></section>
+
+<section id="book"><div class="wrap reveal">
+<span class="sec-tag">Reserve a Table</span>
+<h2>Booked in 30 seconds, confirmed on WhatsApp</h2>
+<p class="lead">No phone tag, no waiting. Pick a slot, preview the confirmation your guest receives — free cancellation up to 2 hours before, as demo copy.</p>
+<div class="split" style="margin-top:36px">
+<div class="panel">
+<label for="bName">Your name</label><input id="bName" placeholder="e.g. Priya Sharma">
+<label for="bWhen">Date &amp; time</label><input id="bWhen" placeholder="e.g. Saturday, 7:30 PM">
+<label for="bGuests">Guests</label><select id="bGuests"><option>2 guests</option><option>4 guests</option><option>6 guests</option><option>8+ guests (group)</option></select>
+<button class="btn btn-gold" id="bookBtn" style="margin-top:20px;width:100%;justify-content:center">Preview WhatsApp Confirmation</button>
+<p style="color:var(--muted);font-size:13px;margin-top:12px">Demo — sends nothing. Free cancellation note is sample policy copy; your real policy goes here.</p>
+</div>
+<div>
+<div class="wa-preview"><div class="wa-bubble" id="waBubble">✅ Table reserved at The Lantern House Café (demo)
+Name: Priya Sharma · Saturday, 7:30 PM · 2 guests
+Free cancellation up to 2 hours before.
+Reply CHANGE to reschedule — see you under the lanterns! 🏮</div>
+<div class="wa-meta">WhatsApp confirmation preview · demo</div></div>
+<p style="color:var(--muted);margin-top:18px">With the BrightLoom WhatsApp Agent, this confirmation, reminders and rescheduling happen automatically — your staff just seats the guest.</p>
+</div>
+</div></div></section>
+
+<section id="events" style="background:linear-gradient(180deg,transparent,rgba(255,107,122,.05),transparent)"><div class="wrap reveal">
+<span class="sec-tag">Private Dining &amp; Events</span>
+<h2>Your celebration, our lanterns</h2>
+<div class="grid">
+<div class="card"><div class="icon">🎂</div><h3>Birthdays</h3><p>Custom cake, decorated corner, and a Reel of the moment — enquiry to confirmation on WhatsApp.</p><span class="tag">Most Booked</span></div>
+<div class="card"><div class="icon">👭</div><h3>Kitty Parties</h3><p>Afternoon slots, group platters and zero bill-splitting drama.</p><span class="tag">Group Friendly</span></div>
+<div class="card"><div class="icon">💼</div><h3>Office &amp; Team Dinners</h3><p>Set menus, GST-ready billing in the live version, and one point of contact.</p><span class="tag">Corporate</span></div>
+<div class="card"><div class="icon">🪔</div><h3>Pujo &amp; Festive Nights</h3><p>Seasonal menus and late hours when Kolkata celebrates — booked out early, every year.</p><span class="tag">Seasonal</span></div>
 </div></div></section>
 
 <section id="visit"><div class="wrap reveal">
@@ -169,7 +241,11 @@ footer{border-top:1px solid var(--line);padding:56px 20px 110px;color:var(--mute
 <div class="card"><div class="icon">🎬</div><h3>UGC Ad + Reel</h3><div class="price">₹1,499 <small>UGC ad · Reel ₹999</small></div><p>Scroll-stopping short videos for Instagram and Facebook that bring footfall.</p></div>
 <div class="card"><div class="icon">💬</div><h3>WhatsApp Agent</h3><div class="price">₹4,999 <small>+ ₹999/month</small></div><p>Menu, timings, location and booking replies on WhatsApp — automatic, 24×7.</p></div>
 <div class="card"><div class="icon">🤖</div><h3>Chat Agent</h3><div class="price">₹3,999 <small>+ ₹799/month</small></div><p>The assistant on this page, trained on your business, answering while you sleep.</p></div>
-</div></div></section>
+</div>
+<div class="bundle"><h3 style="font-size:26px">🏮 The full Lantern system — one bundle, zero missed guests</h3>
+<p style="color:var(--muted);margin-top:12px;max-width:760px">Website brings them in. WhatsApp Agent confirms the table. AI host answers at midnight. Together they work like a front desk that never sleeps — while you run the kitchen. Ask BrightLoom for the bundle quote at approved prices, 50% advance to start.</p>
+<div class="cta-row" style="margin:26px 0 0"><a class="btn btn-gold" href="#book">Reserve a Table</a><a class="btn btn-ghost" href="#menu">Explore Menu</a></div></div>
+</div></section>
 
 <section id="faq"><div class="wrap reveal faq">
 <span class="sec-tag">FAQ</span>
@@ -180,13 +256,20 @@ footer{border-top:1px solid var(--line);padding:56px 20px 110px;color:var(--mute
 <details><summary>What do I need to provide?</summary><p>Your menu, a few good photos, timings and phone number. BrightLoom handles design, writing and setup.</p></details>
 </div></section>
 
+<section class="closing"><div class="wrap reveal">
+<span class="sec-tag">Your Move</span>
+<h2>Want this concept to be yours<br>by next week?</h2>
+<p class="lead" style="margin:0 auto">Your name, your menu, your photos, your WhatsApp — live with BrightLoom Digital, Kolkata. 50% advance to start, balance on delivery.</p>
+<div class="cta-row" style="justify-content:center"><a class="btn btn-gold" href="#grow">See Approved Prices</a><a class="btn btn-wa" href="#book">Start With a Demo Chat</a></div>
+</div></section>
+
 <footer>
 <p style="font-weight:900;color:var(--ink);font-size:19px">BrightLoom Digital · Kolkata</p>
 <p>Websites · UGC Ads &amp; Reels · WhatsApp Agents · Chat Agents for local businesses.</p>
 <p style="font-size:13px;margin-top:12px">DEMO page — fictional café, no real prices, reviews or bookings. Built as a sales demo.</p>
 </footer>
 
-<div class="sticky-cta"><a class="btn btn-wa" href="#visit">WhatsApp</a><a class="btn btn-gold" href="tel:+910000000000">Call Now</a></div>
+<div class="sticky-cta"><a class="btn btn-gold" href="#book">Reserve a Table</a><a class="btn btn-wa" href="#visit">WhatsApp</a></div>
 
 <button class="chat-btn" id="chatBtn" aria-label="Open chat assistant">💬</button>
 <div class="chat-box" id="chatBox">
@@ -211,6 +294,13 @@ document.getElementById('previewBtn').addEventListener('click',function(){
  box.style.display='block';
  box.textContent='✅ Preview only — nothing was sent.\n\nHi! I am '+n+'.\nEnquiry: '+t+'\n'+m+'\n\nIn your live BrightLoom site, this message arrives on the owner\'s WhatsApp instantly.';
 });
+// Booking WhatsApp confirmation preview (sends nothing)
+document.getElementById('bookBtn').addEventListener('click',function(){
+ var n=document.getElementById('bName').value.trim()||'Priya Sharma';
+ var w=document.getElementById('bWhen').value.trim()||'Saturday, 7:30 PM';
+ var g=document.getElementById('bGuests').value;
+ document.getElementById('waBubble').textContent='✅ Table reserved at The Lantern House Café (demo)\nName: '+n+' · '+w+' · '+g+'\nFree cancellation up to 2 hours before.\nReply CHANGE to reschedule — see you under the lanterns! 🏮';
+});
 // Rule-based chat assistant demo
 var msgs=document.getElementById('chatMsgs');
 function addMsg(text,who){var d=document.createElement('div');d.className='msg '+who;d.textContent=text;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight}
@@ -218,7 +308,7 @@ function botReply(q){
  q=q.toLowerCase();
  if(q.indexOf('menu')>-1||q.indexOf('food')>-1||q.indexOf('coffee')>-1)return 'Our demo menu has signature coffees, an all-day kitchen, desserts and party bookings. In the live version, your full menu with photos sits right here. ☕';
  if(q.indexOf('tim')>-1||q.indexOf('open')>-1||q.indexOf('hour')>-1)return 'This is a demo café, so timings are placeholders. Your live site and chat agent will show your real opening hours.';
- if(q.indexOf('book')>-1||q.indexOf('table')>-1||q.indexOf('party')>-1||q.indexOf('birthday')>-1)return 'You can book via the enquiry form on this page or WhatsApp. In the live version the owner gets your booking instantly. 🎉';
+ if(q.indexOf('book')>-1||q.indexOf('table')>-1||q.indexOf('party')>-1||q.indexOf('birthday')>-1)return 'Reserve a Table section on this page previews your WhatsApp confirmation instantly — free cancellation up to 2 hours before (demo copy). Birthdays, kitty, office and Pujo events too! 🎉';
  if(q.indexOf('price')>-1||q.indexOf('cost')>-1||q.indexOf('website')>-1)return 'BrightLoom premium website: ₹4,999 launch offer (regular ₹7,999), 50% advance. UGC Ad ₹1,499, Reel ₹999, WhatsApp Agent ₹4,999+₹999/mo, Chat Agent ₹3,999+₹799/mo.';
  if(q.indexOf('where')>-1||q.indexOf('location')>-1||q.indexOf('address')>-1)return 'Demo location: Park Street area, Kolkata. Your live site will carry your exact address with a Maps link. 📍';
  if(q.indexOf('hi')===0||q.indexOf('hello')>-1)return 'Hello! Ask me about the menu, timings, bookings — or what a website like this costs for your business.';
