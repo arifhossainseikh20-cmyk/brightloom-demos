@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Breka Bakery &amp; Café — Vancouver, Canada</title>
+<style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#17202a;background:#fafafa}
+.hero{background:linear-gradient(135deg,#b5651d,#111827);color:#fff;padding:64px 20px;text-align:center}
+.hero .icon{font-size:56px}.hero h1{font-size:clamp(28px,6vw,48px);margin:12px 0 6px}.hero p{opacity:.92;font-size:18px}
+.btn{display:inline-block;background:#fff;color:#b5651d;font-weight:700;padding:14px 28px;border-radius:999px;text-decoration:none;margin:8px 4px}
+.btn.call{background:transparent;color:#fff;border:2px solid #fff}
+.wrap{max-width:1000px;margin:auto;padding:36px 20px}h2{font-size:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:20px;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.card a{color:#b5651d;font-weight:700;text-decoration:none}
+form{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:22px;display:grid;gap:12px}
+input,select{padding:13px;border:1px solid #d1d5db;border-radius:10px;font-size:16px;width:100%}
+button{background:#b5651d;color:#fff;border:0;padding:15px;border-radius:999px;font-size:17px;font-weight:700;cursor:pointer}
+footer{text-align:center;padding:28px;color:#6b7280;font-size:14px}
+.sticky{position:fixed;bottom:14px;left:14px;right:14px;background:#b5651d;color:#fff;text-align:center;padding:15px;border-radius:999px;font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+@media(min-width:700px){.sticky{display:none}}</style></head><body>
+<header class="hero"><div class="icon">🥐</div><h1>Breka Bakery &amp; Café</h1><p>Fresh baking, 8 Vancouver locations, open 24/7<br>Vancouver, Canada</p>
+<a class="btn" href="#book">Order Enquiry</a><a class="btn call" href="tel:+1604-559-0900">📞 +1 604-559-0900</a></header>
+<main class="wrap"><h2>Our Services</h2><div class="grid"><div class="card"><h3>Custom Cakes</h3><p>Ask us for current pricing — tap below to enquire.</p><a href="#book">Enquire →</a></div><div class="card"><h3>Fresh Pastries</h3><p>Ask us for current pricing — tap below to enquire.</p><a href="#book">Enquire →</a></div><div class="card"><h3>Coffee &amp; Café</h3><p>Ask us for current pricing — tap below to enquire.</p><a href="#book">Enquire →</a></div><div class="card"><h3>Catering Enquiries</h3><p>Ask us for current pricing — tap below to enquire.</p><a href="#book">Enquire →</a></div></div>
+<h2>Why Breka Bakery &amp; Café?</h2><p style="font-size:17px;line-height:1.6">Cake orders, locations and tap-to-call up front — customers order in seconds, day or night.</p>
+<h2 id="book">Order Enquiry</h2>
+<form onsubmit="event.preventDefault();this.innerHTML='<h3>Thank you! (Demo form — no details were sent.)</h3>'">
+<input required placeholder="Your name"><input required type="tel" placeholder="Phone number">
+<select><option>Custom Cakes</option><option>Fresh Pastries</option><option>Coffee &amp; Café</option><option>Catering Enquiries</option></select>
+<input placeholder="Preferred day"><button type="submit">Order Enquiry →</button></form>
+<h2>Contact</h2><p>📞 <a href="tel:+1604-559-0900">+1 604-559-0900</a></p><p>✉️ <a href="mailto:info@breka.ca">info@breka.ca</a></p><p>📍 Vancouver, Canada</p></main>
+<footer>Demo concept by BrightLoom Digital — not the official website.</footer>
+<a class="sticky" href="#book">Order Enquiry →</a></body></html>
